@@ -24,6 +24,7 @@ plt.legend()
 plt.ylim(0, 20)
 
 # Save the visualization
+# The plot is saved as a PNG file in the 'visualizations' directory.
 plt.savefig('visualizations/mrr_growth_analysis.png')
 
 print(f"Average MRR Growth: {average_mrr_growth:.2f}")
